@@ -1,0 +1,55 @@
+body {
+    background: linear-gradient(rgb(144, 119, 190) 0%, rgb(8, 1, 26) 50%, #7a91b8);
+     background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    height: 110vh; /* full viewport height */
+    font-family:'poppins' sans-serif;
+    
+
+}
+
+/* form container */
+.form-container {
+    background: linear-gradient(#2f233f 0%, rgb(194, 221, 229));
+   color: rgb(231, 213, 190);
+   padding: 30px;
+   border-radius: 20px;
+   box-shadow: 0 0 20px rgba(96, 209, 175, 0.3);
+   width: 350px;
+   text-align: center;
+}
+ 
+.form-container label{
+    display: flex;
+    color: #e6e0b3;
+}
+
+
+/* input styling */
+input{
+    width: 50%;
+    padding: 3px;
+    margin-top: 5px;
+    border: 1px solid #7a91b8;
+    border-radius: 5px;
+}
+
+
+/* button styling */
+button{
+    width: 50%;
+    padding: 10px;
+    background-color: #2f233f;
+    color: aliceblue;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button :hover {
+    background-color: aliceblue;
+}
